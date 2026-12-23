@@ -1,0 +1,12 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+logs/
+credentials/
+.tmp/
+.env.*
+!.env.example
+*.sqlite
+*.json.gz
+backups/
